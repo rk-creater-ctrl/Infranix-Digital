@@ -117,6 +117,11 @@
       <image:title>Synapse NEET-UG Mobile Application</image:title>
       <image:caption>AI target engine and medical aspirant preparation platform</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://infranix-digital.vercel.app/duplex-maker.webp</image:loc>
+      <image:title>DuplexMark Back &amp; Front Document Stamping Studio</image:title>
+      <image:caption>Client-side PDF and image watermarking web application</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://infranix-digital.vercel.app/about</loc>

@@ -174,7 +174,8 @@ const pageMeta = {
     images: [
       { file: "edu-nova-erp.webp", title: "EDU-NOVA ERP Deployment Case Study", caption: "Multi-campus school management ERP deployment" },
       { file: "result-portal.webp", title: "Online Examination Portal Case Study", caption: "High-concurrency student result verification platform" },
-      { file: "synapse-neet-app.webp", title: "Synapse NEET-UG Mobile Application", caption: "AI target engine and medical aspirant preparation platform" }
+      { file: "synapse-neet-app.webp", title: "Synapse NEET-UG Mobile Application", caption: "AI target engine and medical aspirant preparation platform" },
+      { file: "duplex-maker.webp", title: "DuplexMark Back & Front Document Stamping Studio", caption: "Client-side PDF and image watermarking web application" }
     ]
   },
   "about.html": {
@@ -343,7 +344,8 @@ const imageAlts = {
   "edu-nova-erp.webp": "EDU-NOVA school management ERP software dashboard screenshot",
   "result-portal.webp": "Online examination result and marksheet verification portal screenshot",
   "synapse-neet-app.webp": "Synapse NEET-UG medical aspirant AI preparation mobile app screenshot",
-  "synapse-neet-app-full.webp": "Synapse NEET-UG mobile application complete interface screenshot"
+  "synapse-neet-app-full.webp": "Synapse NEET-UG mobile application complete interface screenshot",
+  "duplex-maker.webp": "DuplexMark back and front document stamping web application screenshot"
 };
 
 const serviceOffers = [
@@ -682,6 +684,12 @@ function ensureAdvancedHeadTags(html, file, meta) {
   }
 
   // 4. Clean up any existing SEO / Social / Schema tags injected by previous passes
+  html = html.replace(/\n*<!-- Primary SEO & Crawler Meta -->\n*/gi, "");
+  html = html.replace(/\n*<!-- Regional & Local SEO Tags \(Rewa, MP, India\) -->\n*/gi, "");
+  html = html.replace(/\n*<!-- Open Graph \/ Facebook -->\n*/gi, "");
+  html = html.replace(/\n*<!-- Twitter Cards -->\n*/gi, "");
+  html = html.replace(/\n*<!-- Performance & Resource Hints -->\n*/gi, "");
+  html = html.replace(/\n*<!-- Schema\.org Multi-Entity Graph \(Organization, WebSite, Breadcrumbs, FAQs, Services\) -->\n*/gi, "");
   html = html.replace(/\n?<meta[^>]+data-codenexus-seo[^>]*>/gi, "");
   html = html.replace(/\n?<meta\s+name=["']keywords["'][^>]*>/gi, "");
   html = html.replace(/\n?<meta\s+name=["']robots["'][^>]*>/gi, "");
@@ -693,6 +701,7 @@ function ensureAdvancedHeadTags(html, file, meta) {
   html = html.replace(/\n?<link\s+rel=["']author["'][^>]*>/gi, "");
   html = html.replace(/\n?<link\s+rel=["']dns-prefetch["'][^>]*>/gi, "");
   html = html.replace(/\n?<script type="application\/ld\+json" data-codenexus-schema>[\s\S]*?<\/script>/gi, "");
+  html = html.replace(/(\r?\n)+<\/head>/i, "\n</head>");
 
   // 5. Build rich SEO, Geo, Social, and Performance Head Block
   const seoBlock = [
