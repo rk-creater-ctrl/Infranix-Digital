@@ -122,6 +122,11 @@
       <image:title>DuplexMark Back &amp; Front Document Stamping Studio</image:title>
       <image:caption>Client-side PDF and image watermarking web application</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://infranix-digital.vercel.app/textmorph.webp</image:loc>
+      <image:title>TextMorph OCR Image &amp; PDF Text Editor</image:title>
+      <image:caption>Browser-based OCR and inline PDF/image text editing application</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://infranix-digital.vercel.app/about</loc>
