@@ -127,6 +127,11 @@
       <image:title>TextMorph OCR Image &amp; PDF Text Editor</image:title>
       <image:caption>Browser-based OCR and inline PDF/image text editing application</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://infranix-digital.vercel.app/beatslot.webp</image:loc>
+      <image:title>BeatSlot Studio Video Template Extractor</image:title>
+      <image:caption>100% offline Computer Vision and audio-beat video template extractor web application</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://infranix-digital.vercel.app/about</loc>
