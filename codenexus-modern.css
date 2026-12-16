@@ -647,6 +647,13 @@ header::after {
   100% { transform: scale(0.95); opacity: 0.8; }
 }
 
+.console-dual-stage {
+  display: grid;
+  grid-template-columns: 1.75fr 0.85fr;
+  gap: 12px;
+  align-items: stretch;
+}
+
 .console-preview {
   position: relative;
   border-radius: 12px;
@@ -655,36 +662,56 @@ header::after {
   background: var(--cn-bg-cloud);
 }
 
+.console-dual-stage .console-preview {
+  height: 220px;
+}
+
 .console-preview img {
   width: 100%;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  object-position: top left;
   display: block;
+}
+
+.console-mobile-frame {
+  border: 2px solid var(--cn-navy);
+  background: #0F172A;
+}
+
+.console-mobile-frame img {
+  object-position: top center;
 }
 
 .preview-overlay {
   position: absolute;
-  bottom: 12px;
-  left: 12px;
-  right: 12px;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  background: rgba(16, 24, 40, 0.88);
+  gap: 6px;
+  background: rgba(16, 24, 40, 0.9);
   backdrop-filter: blur(8px);
-  padding: 8px 14px;
+  padding: 6px 10px;
   border-radius: 8px;
   color: #FFFFFF;
-  font-size: 0.82rem;
+  font-size: 0.76rem;
 }
 
 .preview-tag {
   color: var(--cn-cyan);
   font-weight: 700;
+  white-space: nowrap;
 }
 
 .preview-client {
   color: #E2E8F0;
-  font-size: 0.76rem;
+  font-size: 0.7rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 .console-subgrid {
@@ -2635,6 +2662,18 @@ textarea:focus {
   .hero h1,
   .page-hero h1 {
     font-size: 2.15rem !important;
+  }
+
+  .console-dual-stage {
+    grid-template-columns: 1fr;
+  }
+
+  .console-dual-stage .console-erp-frame {
+    height: auto;
+  }
+
+  .console-dual-stage .console-mobile-frame {
+    height: 260px;
   }
 
   .console-subgrid,
