@@ -177,7 +177,8 @@ const pageMeta = {
       { file: "synapse-neet-app.webp", title: "Synapse NEET-UG Mobile Application", caption: "AI target engine and medical aspirant preparation platform" },
       { file: "duplex-maker.webp", title: "DuplexMark Back & Front Document Stamping Studio", caption: "Client-side PDF and image watermarking web application" },
       { file: "textmorph.webp", title: "TextMorph OCR Image & PDF Text Editor", caption: "Browser-based OCR and inline PDF/image text editing application" },
-      { file: "beatslot.webp", title: "BeatSlot Studio Video Template Extractor", caption: "100% offline Computer Vision and audio-beat video template extractor web application" }
+      { file: "beatslot.webp", title: "BeatSlot Studio Video Template Extractor", caption: "100% offline Computer Vision and audio-beat video template extractor web application" },
+      { file: "radha-swami-ecommerce.webp", title: "Radha Swami Sweets E-Commerce Store", caption: "Full-featured food and sweets e-commerce platform with live cart and order tracking" }
     ]
   },
   "about.html": {
@@ -349,7 +350,8 @@ const imageAlts = {
   "synapse-neet-app-full.webp": "Synapse NEET-UG mobile application complete interface screenshot",
   "duplex-maker.webp": "DuplexMark back and front document stamping web application screenshot",
   "textmorph.webp": "TextMorph OCR image and PDF inline text editor web application screenshot",
-  "beatslot.webp": "BeatSlot Studio offline computer vision video template extractor web application screenshot"
+  "beatslot.webp": "BeatSlot Studio offline computer vision video template extractor web application screenshot",
+  "radha-swami-ecommerce.webp": "Radha Swami Sweets e-commerce store storefront screenshot"
 };
 
 const serviceOffers = [

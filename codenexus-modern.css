@@ -1218,10 +1218,13 @@ header::after {
 /* Compact Short Cards for Projects Grid */
 .projects-grid .project-card {
   border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.04);
 }
 
 .projects-grid .project-card img {
-  height: 140px;
+  height: 145px;
+  object-fit: cover;
+  object-position: top center;
 }
 
 .projects-grid .project-content {

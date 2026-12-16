@@ -132,6 +132,11 @@
       <image:title>BeatSlot Studio Video Template Extractor</image:title>
       <image:caption>100% offline Computer Vision and audio-beat video template extractor web application</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://infranix-digital.vercel.app/radha-swami-ecommerce.webp</image:loc>
+      <image:title>Radha Swami Sweets E-Commerce Store</image:title>
+      <image:caption>Full-featured food and sweets e-commerce platform with live cart and order tracking</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://infranix-digital.vercel.app/about</loc>
