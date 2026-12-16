@@ -16,7 +16,16 @@
       ]
     },
     {
-      "source": "/(.*)\\.(css|js|png|jpg|jpeg|webp|ico|svg)",
+      "source": "/(.*)\\.(css|js)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)\\.(png|jpg|jpeg|webp|ico|svg)",
       "headers": [
         {
           "key": "Cache-Control",

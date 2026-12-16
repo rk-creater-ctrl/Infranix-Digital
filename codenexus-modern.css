@@ -1057,8 +1057,8 @@ header::after {
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(272px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+  gap: 18px;
   align-items: stretch;
 }
 
@@ -1221,29 +1221,29 @@ header::after {
 }
 
 .projects-grid .project-card img {
-  height: 150px;
+  height: 140px;
 }
 
 .projects-grid .project-content {
-  padding: 14px 16px;
+  padding: 12px 14px;
 }
 
 .projects-grid .verified-badge {
-  font-size: 0.68rem;
-  padding: 3px 8px;
-  margin-bottom: 6px;
+  font-size: 0.66rem;
+  padding: 2px 7px;
+  margin-bottom: 5px;
 }
 
 .projects-grid .project-content h3 {
-  font-size: 1.02rem !important;
-  line-height: 1.3 !important;
-  margin: 0 0 6px 0 !important;
+  font-size: 0.98rem !important;
+  line-height: 1.28 !important;
+  margin: 0 0 5px 0 !important;
 }
 
 .projects-grid .project-content p {
-  font-size: 0.83rem;
-  line-height: 1.48;
-  margin: 0 0 12px 0;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  margin: 0 0 10px 0;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -1261,8 +1261,8 @@ header::after {
 
 .projects-grid .visit-btn,
 .projects-grid .outline-btn {
-  padding: 7px 13px !important;
-  font-size: 0.8rem !important;
+  padding: 6px 12px !important;
+  font-size: 0.78rem !important;
   border-radius: 7px !important;
 }
 
