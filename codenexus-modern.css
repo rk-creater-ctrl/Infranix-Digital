@@ -1209,46 +1209,141 @@ header::after {
   box-shadow: 0 4px 14px var(--cn-cyan-glow) !important;
 }
 
-/* Portfolio Filters & Category Headers */
+/* Projects Enterprise Hero & Filter Control Dock */
+.projects-hero {
+  background: radial-gradient(circle at 50% 0%, rgba(0, 184, 217, 0.08), transparent 60%),
+              linear-gradient(180deg, #F4F7FB 0%, #FFFFFF 100%) !important;
+  padding: clamp(44px, 5.5vw, 72px) clamp(18px, 4vw, 32px) clamp(32px, 4vw, 44px) !important;
+  border-bottom: 1px solid var(--cn-border) !important;
+  text-align: center !important;
+}
+
+.projects-hero .hero-badge {
+  margin-bottom: 16px;
+}
+
+.projects-hero .projects-title {
+  max-width: 880px !important;
+  font-size: clamp(2.15rem, 3.8vw, 3.15rem) !important;
+  line-height: 1.15 !important;
+  margin: 0 auto 14px auto !important;
+}
+
+.projects-hero .projects-tagline {
+  max-width: 720px !important;
+  margin: 0 auto !important;
+}
+
+.projects-hero + .projects-section {
+  border-top: none !important;
+  padding-top: clamp(32px, 4vw, 48px) !important;
+}
+
 .filter-bar,
 .portfolio-filter-bar {
-  display: flex !important;
+  display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
   flex-wrap: wrap !important;
-  gap: 10px !important;
-  margin: 0 auto clamp(32px, 4vw, 48px) auto !important;
-  max-width: 1040px !important;
+  gap: 8px !important;
+  margin: 28px auto 0 auto !important;
+  padding: 8px !important;
+  background: #FFFFFF !important;
+  border: 1px solid var(--cn-border) !important;
+  border-radius: 16px !important;
+  box-shadow: 0 12px 32px rgba(16, 24, 40, 0.07) !important;
+  max-width: 100% !important;
 }
 
-.projects-grid .project-intro {
-  grid-column: 1 / -1;
-  max-width: 100% !important;
-  padding: 20px 26px !important;
-  margin-bottom: 4px !important;
+.filter-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  border-radius: 10px;
+  background: transparent;
+  border: 1px solid transparent;
+  color: var(--cn-deep-navy);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  text-decoration: none;
+}
+
+.filter-pill i {
+  color: var(--cn-cyan);
+  font-size: 0.88rem;
+  transition: transform 0.2s ease;
+}
+
+.filter-pill:hover {
+  background: var(--cn-bg-cloud);
+  border-color: rgba(0, 184, 217, 0.35);
+  color: var(--cn-navy);
+  transform: translateY(-1px);
+}
+
+.filter-pill:hover i {
+  transform: scale(1.1);
+}
+
+.filter-pill.active {
+  background: linear-gradient(135deg, #101828 0%, #172B4D 100%);
+  border-color: var(--cn-cyan);
+  color: #FFFFFF;
+  box-shadow: 0 8px 20px rgba(0, 184, 217, 0.24);
+}
+
+.filter-pill.active i {
+  color: var(--cn-cyan);
+}
+
+.filter-count {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--cn-bg-cloud);
+  color: var(--cn-navy);
+  border: 1px solid var(--cn-border);
+}
+
+.filter-pill.active .filter-count {
+  background: var(--cn-cyan);
+  border-color: var(--cn-cyan);
+  color: #05101E;
 }
 
 .project-category-header,
 .active-category-banner {
   grid-column: 1 / -1;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: space-between;
   flex-wrap: wrap;
-  gap: 12px;
-  padding: 20px 0 12px 0;
-  margin-top: 12px;
-  border-bottom: 2px solid var(--cn-border);
+  gap: 16px;
+  padding: 18px 24px;
+  margin-top: 16px;
+  background: var(--cn-bg-cloud);
+  border: 1px solid var(--cn-border);
+  border-left: 4px solid var(--cn-cyan);
+  border-radius: 12px;
 }
 
 .project-category-header:first-of-type {
-  margin-top: 4px;
+  margin-top: 0;
+}
+
+.project-category-header > div:first-child,
+.active-category-banner > div:first-child {
+  flex: 1 1 380px;
 }
 
 .project-category-header h2,
 .active-category-banner h2 {
   font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif !important;
-  font-size: clamp(1.35rem, 2.4vw, 1.75rem) !important;
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem) !important;
   font-weight: 800 !important;
   color: var(--cn-navy) !important;
   margin: 0 0 4px 0 !important;
@@ -1260,72 +1355,43 @@ header::after {
 .project-category-header h2 i,
 .active-category-banner h2 i {
   color: var(--cn-cyan);
-  font-size: 1.15rem;
+  font-size: 1.05rem;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: rgba(0, 184, 217, 0.12);
+  border: 1px solid rgba(0, 184, 217, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .project-category-header p,
 .active-category-banner p {
   color: var(--cn-text-secondary);
-  font-size: 0.94rem;
+  font-size: 0.92rem;
+  line-height: 1.5;
   margin: 0;
 }
 
 .category-count-pill {
   display: inline-flex;
   align-items: center;
-  padding: 5px 12px;
+  padding: 6px 14px;
   border-radius: 999px;
-  background: var(--cn-bg-cloud);
-  border: 1px solid var(--cn-border);
+  background: #FFFFFF;
+  border: 1px solid rgba(0, 184, 217, 0.35);
   color: var(--cn-navy);
   font-size: 0.8rem;
   font-weight: 700;
   white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.04);
 }
 
 .active-category-banner[hidden] {
   display: none !important;
-}
-
-.filter-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 18px;
-  border-radius: 999px;
-  background: #FFFFFF;
-  border: 1px solid var(--cn-border);
-  color: var(--cn-text-secondary);
-  font-size: 0.88rem;
-  font-weight: 600;
-  cursor: pointer;
-  transition: all 0.2s ease;
-  text-decoration: none;
-}
-
-.filter-pill:hover {
-  background: var(--cn-bg-cloud);
-  border-color: var(--cn-cyan);
-  color: var(--cn-navy);
-}
-
-.filter-pill.active {
-  background: var(--cn-navy);
-  border-color: var(--cn-navy);
-  color: #FFFFFF;
-}
-
-.filter-count {
-  font-size: 0.75rem;
-  padding: 2px 7px;
-  border-radius: 999px;
-  background: var(--cn-bg-cloud);
-  color: var(--cn-navy);
-}
-
-.filter-pill.active .filter-count {
-  background: var(--cn-cyan);
-  color: #FFFFFF;
 }
 
 .like-dislike {

@@ -25,12 +25,48 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-
-
-
-
-
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 <!-- Primary SEO & Crawler Meta -->
 <meta name="keywords" content="Infranix Digital portfolio, software case studies, school ERP demo, client projects, live web deployments">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -264,21 +300,25 @@
 </nav>
 </header>
 
+<section class="page-hero projects-hero">
+  <div class="hero-badge">
+    <span class="hero-badge-dot"></span>
+    <span>Verified Portfolio &amp; Client Deployments</span>
+  </div>
+  <h1 class="projects-title">Engineered Deployments &amp; <span class="cyan-text">Live Systems</span></h1>
+  <p class="projects-tagline">Browse verified commercial client builds (school websites, institutional ERPs, and Synapse app), responsive web portals, software tools, and interactive applications.</p>
+
+  <div class="portfolio-filter-bar" role="tablist" aria-label="Project categories">
+    <button type="button" class="filter-pill active" data-filter="all"><i class="fas fa-th-large" aria-hidden="true"></i> All Work <span class="filter-count">31</span></button>
+    <button type="button" class="filter-pill" data-filter="client-builds"><i class="fas fa-award" aria-hidden="true"></i> Client Builds <span class="filter-count">7</span></button>
+    <button type="button" class="filter-pill" data-filter="websites"><i class="fas fa-globe" aria-hidden="true"></i> Websites <span class="filter-count">9</span></button>
+    <button type="button" class="filter-pill" data-filter="software"><i class="fas fa-cogs" aria-hidden="true"></i> Software &amp; ERP <span class="filter-count">18</span></button>
+    <button type="button" class="filter-pill" data-filter="applications"><i class="fas fa-mobile-alt" aria-hidden="true"></i> Applications <span class="filter-count">5</span></button>
+  </div>
+</section>
+
 <section class="projects-section">
-<h1 class="projects-title scroll-animate">Engineered Deployments &amp; System Architectures</h1>
-<p class="projects-tagline scroll-animate">Browse our portfolio organized by category: verified client builds, websites, software &amp; ERP systems, and interactive applications.</p>
-
-<div class="portfolio-filter-bar scroll-animate">
-<button class="filter-pill active" data-filter="all"><i class="fas fa-th-large"></i> All Work <span class="filter-count">31</span></button>
-<button class="filter-pill" data-filter="client-builds"><i class="fas fa-star"></i> Client Builds <span class="filter-count">7</span></button>
-<button class="filter-pill" data-filter="websites"><i class="fas fa-globe"></i> Websites <span class="filter-count">9</span></button>
-<button class="filter-pill" data-filter="software"><i class="fas fa-cogs"></i> Software &amp; ERP <span class="filter-count">18</span></button>
-<button class="filter-pill" data-filter="applications"><i class="fas fa-mobile-alt"></i> Applications <span class="filter-count">5</span></button>
-</div>
-
 <div class="projects-grid">
-
-<div class="quote-card project-intro scroll-animate"><strong>System Architecture Notice:</strong> Commercial <strong>Client Builds</strong> feature verified client school websites, institutional ERP platforms, and the Synapse application. Browse by category above or scroll through each engineered collection below.</div>
 
 <div class="active-category-banner" id="activeCategoryBanner" hidden>
   <div>
@@ -286,38 +326,6 @@
     <p id="activeCategoryDesc"></p>
   </div>
   <span class="category-count-pill" id="activeCategoryCount"></span>
-</div>
-
-<!-- ==================== CATEGORY 1: CLIENT BUILDS ==================== -->
-<div class="project-category-header" data-section="client-builds">
-  <div>
-    <h2><i class="fas fa-star" aria-hidden="true"></i> Client Builds</h2>
-    <p>Verified commercial deliveries including both Savvy Mother school websites, institutional ERP systems, Result &amp; Attendance software, Guruvandan website, and Synapse app.</p>
-  </div>
-  <span class="category-count-pill">7 Client Products</span>
-</div>
-
-<!-- Client Build 1: EDU-NOVA ERP -->
-<div class="project-card flagship-card scroll-animate" data-category="client-builds software">
-<img src="edu-nova-erp.webp" alt="EDU-NOVA school management ERP software dashboard screenshot" loading="lazy" decoding="async">
-<div class="project-content">
-<span class="verified-badge"><i class="fas fa-check-circle"></i> Verified Client Build &bull; ERP</span>
-<h3>EDU-NOVA Institutional ERP</h3>
-<p>Comprehensive school ERP software cockpit designed for Savvy Mother International School (Rewa Campus). Features real-time control for admissions, student desk KYC, staff rosters, attendance tracking, fee ledgers with receipt issue, live CRM website leads, and fleet transport operations.</p>
-<div class="project-proof">
-<span>Live ERP Cockpit</span>
-<span>Next.js &amp; Cloud</span>
-<span>Fee &amp; Attendance</span>
-<span>Savvy Mother School</span>
-</div>
-<div class="project-actions">
-<a href="https://savvy-school-management.vercel.app" class="visit-btn" target="_blank" rel="noopener"><i class="fas fa-external-link-alt"></i> Visit Live</a>
-<div class="like-dislike">
-<button class="like-btn"><i class="fas fa-thumbs-up"></i></button>
-<span class="like-count">0</span>
-<button class="dislike-btn"><i class="fas fa-thumbs-down"></i></button>
-<span class="dislike-count">0</span>
-</div>
 </div>
 </div>
 </div>
@@ -1030,99 +1038,101 @@
 </footer>
 
 <script>
-document.getElementById("year").textContent=new Date().getFullYear();
-
-/* Like / Dislike */
-document.querySelectorAll(".project-card").forEach(card=>{
-let like=0,dislike=0;
-card.querySelector(".like-btn").onclick=()=>{
-like++;
-card.querySelector(".like-count").innerText=like;
-};
-card.querySelector(".dislike-btn").onclick=()=>{
-dislike++;
-card.querySelector(".dislike-count").innerText=dislike;
-};
-});
+const yearEl = document.getElementById("year");
+if (yearEl) yearEl.textContent = new Date().getFullYear();
 
 /* Scroll Animation */
-const observer=new IntersectionObserver(entries=>{
-entries.forEach(entry=>{
-if(entry.isIntersecting){
-entry.target.classList.add("show");
-}
-});
-},{threshold:0.15});
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+}, { threshold: 0.08 });
 
-document.querySelectorAll(".scroll-animate").forEach(el=>observer.observe(el));
+document.querySelectorAll(".scroll-animate").forEach(el => observer.observe(el));
 
 /* Interactive Category Filter */
-const filterPills = document.querySelectorAll('.filter-pill');
-const allProjectCards = document.querySelectorAll('.project-card');
-const categoryHeaders = document.querySelectorAll('.project-category-header');
-const activeBanner = document.getElementById('activeCategoryBanner');
-const activeTitle = document.getElementById('activeCategoryTitle');
-const activeDesc = document.getElementById('activeCategoryDesc');
-const activeCount = document.getElementById('activeCategoryCount');
+const filterPills = document.querySelectorAll(".filter-pill");
+const allProjectCards = document.querySelectorAll(".project-card");
+const categoryHeaders = document.querySelectorAll(".project-category-header");
+const activeBanner = document.getElementById("activeCategoryBanner");
+const activeTitle = document.getElementById("activeCategoryTitle");
+const activeDesc = document.getElementById("activeCategoryDesc");
+const activeCount = document.getElementById("activeCategoryCount");
 
 const categoryMeta = {
-  'client-builds': {
-    icon: 'fa-star',
-    title: 'Client Builds',
-    desc: 'All verified client products — Savvy Mother International & Toddler school websites, EDU-NOVA ERP, Result & Attendance systems, Guruvandan website, and Synapse app.'
+  "client-builds": {
+    icon: "fa-award",
+    title: "Client Builds",
+    desc: "All verified client products — Savvy Mother International & Toddler school websites, EDU-NOVA ERP, Result & Attendance systems, Guruvandan website, and Synapse app."
   },
-  'websites': {
-    icon: 'fa-globe',
-    title: 'Websites',
-    desc: 'All client and showcase websites, school portals, publishing platforms, and responsive business sites.'
+  "websites": {
+    icon: "fa-globe",
+    title: "Websites",
+    desc: "All client and showcase websites, school portals, publishing platforms, and responsive business sites."
   },
-  'software': {
-    icon: 'fa-cogs',
-    title: 'Software & ERP Systems',
-    desc: 'Institutional school ERPs, attendance and marksheet software, Python desktop tools, AI systems, and embedded hardware software.'
+  "software": {
+    icon: "fa-cogs",
+    title: "Software & ERP Systems",
+    desc: "Institutional school ERPs, attendance and marksheet software, Python desktop tools, AI systems, and embedded hardware software."
   },
-  'applications': {
-    icon: 'fa-mobile-alt',
-    title: 'Applications',
-    desc: 'Mobile learning platforms including Synapse NEET-UG and interactive browser applications.'
+  "applications": {
+    icon: "fa-mobile-alt",
+    title: "Applications",
+    desc: "Mobile learning platforms including Synapse NEET-UG and interactive browser applications."
   }
 };
 
-filterPills.forEach(pill => {
-  pill.addEventListener('click', () => {
-    filterPills.forEach(p => p.classList.remove('active'));
-    pill.classList.add('active');
-    const filter = pill.getAttribute('data-filter');
+function applyCategoryFilter(filter) {
+  filterPills.forEach(p => {
+    const isMatch = p.getAttribute("data-filter") === filter;
+    p.classList.toggle("active", isMatch);
+    p.setAttribute("aria-selected", String(isMatch));
+  });
 
-    let visibleCount = 0;
-    allProjectCards.forEach(card => {
-      const cats = (card.getAttribute('data-category') || '').trim().split(/\s+/);
-      if (filter === 'all' || cats.includes(filter)) {
-        card.style.display = '';
-        visibleCount++;
-        setTimeout(() => card.classList.add('show'), 10);
-      } else {
-        card.style.display = 'none';
-      }
-    });
-
-    if (filter === 'all') {
-      categoryHeaders.forEach(h => { h.style.display = ''; });
-      if (activeBanner) activeBanner.hidden = true;
+  let visibleCount = 0;
+  allProjectCards.forEach(card => {
+    const cats = (card.getAttribute("data-category") || "").trim().split(/\s+/);
+    if (filter === "all" || cats.includes(filter)) {
+      card.style.display = "";
+      card.classList.add("show");
+      visibleCount++;
     } else {
-      categoryHeaders.forEach(h => { h.style.display = 'none'; });
-      const info = categoryMeta[filter];
-      if (activeBanner && info) {
-        activeTitle.innerHTML = `<i class="fas ${info.icon}" aria-hidden="true"></i> ${info.title}`;
-        activeDesc.textContent = info.desc;
-        activeCount.textContent = `${visibleCount} Projects`;
-        activeBanner.hidden = false;
-      }
+      card.style.display = "none";
     }
   });
-});
+
+  if (filter === "all") {
+    categoryHeaders.forEach(h => { h.style.display = ""; });
+    if (activeBanner) activeBanner.hidden = true;
+  } else {
+    categoryHeaders.forEach(h => { h.style.display = "none"; });
+    const info = categoryMeta[filter];
+    if (activeBanner && info) {
+      activeTitle.innerHTML = `<i class="fas ${info.icon}" aria-hidden="true"></i> ${info.title}`;
+      activeDesc.textContent = info.desc;
+      activeCount.textContent = `${visibleCount} Projects`;
+      activeBanner.hidden = false;
+    }
+  }
+}
+
+filterPills.forEach(pill => {
+  pill.addEventListener("click", () => {
+    const filter = pill.getAttribute("data-filter") || "all";
+    applyCategoryFilter(filter);
+  });
 });
 
+const initialCategory = new URLSearchParams(window.location.search).get("category");
+if (initialCategory && (initialCategory === "all" || categoryMeta[initialCategory])) {
+  applyCategoryFilter(initialCategory);
+} else {
+  allProjectCards.forEach((card, idx) => {
+    if (idx < 7) card.classList.add("show");
+  });
+}
 </script>
 
 <script src="codenexus-modern.js"></script>
