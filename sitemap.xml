@@ -137,6 +137,11 @@
       <image:title>Radha Swami Sweets E-Commerce Store</image:title>
       <image:caption>Full-featured food and sweets e-commerce platform with live cart and order tracking</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://infranix-digital.vercel.app/institute-marksheet-generator.webp</image:loc>
+      <image:title>Institute Marksheet Generator</image:title>
+      <image:caption>Academic transcript builder with Theory, Practical &amp; Internal marks and PDF export</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://infranix-digital.vercel.app/about</loc>

@@ -178,7 +178,8 @@ const pageMeta = {
       { file: "duplex-maker.webp", title: "DuplexMark Back & Front Document Stamping Studio", caption: "Client-side PDF and image watermarking web application" },
       { file: "textmorph.webp", title: "TextMorph OCR Image & PDF Text Editor", caption: "Browser-based OCR and inline PDF/image text editing application" },
       { file: "beatslot.webp", title: "BeatSlot Studio Video Template Extractor", caption: "100% offline Computer Vision and audio-beat video template extractor web application" },
-      { file: "radha-swami-ecommerce.webp", title: "Radha Swami Sweets E-Commerce Store", caption: "Full-featured food and sweets e-commerce platform with live cart and order tracking" }
+      { file: "radha-swami-ecommerce.webp", title: "Radha Swami Sweets E-Commerce Store", caption: "Full-featured food and sweets e-commerce platform with live cart and order tracking" },
+      { file: "institute-marksheet-generator.webp", title: "Institute Marksheet Generator", caption: "Academic transcript builder with Theory, Practical & Internal marks and PDF export" }
     ]
   },
   "about.html": {
@@ -321,6 +322,7 @@ const imageAlts = {
   "QR-code-generator.webp": "Dynamic QR code generator software tool screenshot",
   "marksheet-generator.png": "Automated institutional marksheet generator software screenshot",
   "marksheet-generator.webp": "Automated institutional marksheet generator software screenshot",
+  "institute-marksheet-generator.webp": "Institute Marksheet Generator web application screenshot",
   "YT-video-installer.png": "Media downloader software application screenshot",
   "youtube-downloader.webp": "Media downloader software application screenshot",
   "Object-distance-ditector.png": "Ultrasonic object distance detector project prototype",
