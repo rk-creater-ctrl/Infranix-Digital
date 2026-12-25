@@ -179,7 +179,8 @@ const pageMeta = {
       { file: "textmorph.webp", title: "TextMorph OCR Image & PDF Text Editor", caption: "Browser-based OCR and inline PDF/image text editing application" },
       { file: "beatslot.webp", title: "BeatSlot Studio Video Template Extractor", caption: "100% offline Computer Vision and audio-beat video template extractor web application" },
       { file: "radha-swami-ecommerce.webp", title: "Radha Swami Sweets E-Commerce Store", caption: "Full-featured food and sweets e-commerce platform with live cart and order tracking" },
-      { file: "institute-marksheet-generator.webp", title: "Institute Marksheet Generator", caption: "Academic transcript builder with Theory, Practical & Internal marks and PDF export" }
+      { file: "institute-marksheet-generator.webp", title: "Institute Marksheet Generator", caption: "Academic transcript builder with Theory, Practical & Internal marks and PDF export" },
+      { file: "edu-nova-toddler-erp.webp", title: "Edu-Nova Pro ERP — Savvy Mother Toddler School", caption: "Full-suite school ERP for Savvy Mother Toddler School with fee collection, attendance, and CSV/PDF reports" }
     ]
   },
   "about.html": {
@@ -347,6 +348,7 @@ const imageAlts = {
   "school-management.webp": "School management ERP software administrative screenshot",
   "savvy-mother-school.webp": "Savvy Mother International School official website screenshot",
   "edu-nova-erp.webp": "EDU-NOVA school management ERP software dashboard screenshot",
+  "edu-nova-toddler-erp.webp": "Edu-Nova Pro school ERP dashboard for Savvy Mother Toddler School",
   "result-portal.webp": "Online examination result and marksheet verification portal screenshot",
   "synapse-neet-app.webp": "Synapse NEET-UG medical aspirant AI preparation mobile app screenshot",
   "synapse-neet-app-full.webp": "Synapse NEET-UG mobile application complete interface screenshot",

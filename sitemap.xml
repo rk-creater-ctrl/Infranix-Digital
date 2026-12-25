@@ -142,6 +142,11 @@
       <image:title>Institute Marksheet Generator</image:title>
       <image:caption>Academic transcript builder with Theory, Practical &amp; Internal marks and PDF export</image:caption>
     </image:image>
+    <image:image>
+      <image:loc>https://infranix-digital.vercel.app/edu-nova-toddler-erp.webp</image:loc>
+      <image:title>Edu-Nova Pro ERP — Savvy Mother Toddler School</image:title>
+      <image:caption>Full-suite school ERP for Savvy Mother Toddler School with fee collection, attendance, and CSV/PDF reports</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://infranix-digital.vercel.app/about</loc>
