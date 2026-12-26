@@ -12,7 +12,7 @@
       <image:caption>Enterprise digital engineering and software development firm</image:caption>
     </image:image>
     <image:image>
-      <image:loc>https://infranix-digital.vercel.app/edu-nova-erp.webp</image:loc>
+      <image:loc>https://infranix-digital.vercel.app/edu-nova-intl-erp.webp</image:loc>
       <image:title>EDU-NOVA School Management ERP Dashboard</image:title>
       <image:caption>Enterprise school ERP software architecture</image:caption>
     </image:image>
@@ -34,7 +34,7 @@
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
     <image:image>
-      <image:loc>https://infranix-digital.vercel.app/edu-nova-erp.webp</image:loc>
+      <image:loc>https://infranix-digital.vercel.app/edu-nova-intl-erp.webp</image:loc>
       <image:title>EDU-NOVA School Management ERP Interface</image:title>
       <image:caption>Student, staff, attendance, and fee management software</image:caption>
     </image:image>
@@ -103,7 +103,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
     <image:image>
-      <image:loc>https://infranix-digital.vercel.app/edu-nova-erp.webp</image:loc>
+      <image:loc>https://infranix-digital.vercel.app/edu-nova-intl-erp.webp</image:loc>
       <image:title>EDU-NOVA ERP Deployment Case Study</image:title>
       <image:caption>Multi-campus school management ERP deployment</image:caption>
     </image:image>

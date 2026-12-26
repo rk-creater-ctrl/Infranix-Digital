@@ -20,7 +20,7 @@ const pageMeta = {
     changefreq: "weekly",
     images: [
       { file: "logo.png", title: "Infranix Digital Official Brand Logo", caption: "Enterprise digital engineering and software development firm" },
-      { file: "edu-nova-erp.webp", title: "EDU-NOVA School Management ERP Dashboard", caption: "Enterprise school ERP software architecture" },
+      { file: "edu-nova-intl-erp.webp", title: "EDU-NOVA School Management ERP Dashboard", caption: "Enterprise school ERP software architecture" },
       { file: "savvy-mother-school.webp", title: "Savvy Mother International School Portal", caption: "Responsive school website development" }
     ]
   },
@@ -52,7 +52,7 @@ const pageMeta = {
       price: "7999"
     },
     images: [
-      { file: "edu-nova-erp.webp", title: "EDU-NOVA School Management ERP Interface", caption: "Student, staff, attendance, and fee management software" }
+      { file: "edu-nova-intl-erp.webp", title: "EDU-NOVA School Management ERP Interface", caption: "Student, staff, attendance, and fee management software" }
     ]
   },
   "school-website.html": {
@@ -172,7 +172,7 @@ const pageMeta = {
       { name: "Projects", url: `${baseUrl}/projects` }
     ],
     images: [
-      { file: "edu-nova-erp.webp", title: "EDU-NOVA ERP Deployment Case Study", caption: "Multi-campus school management ERP deployment" },
+      { file: "edu-nova-intl-erp.webp", title: "EDU-NOVA ERP Deployment Case Study", caption: "Multi-campus school management ERP deployment" },
       { file: "result-portal.webp", title: "Online Examination Portal Case Study", caption: "High-concurrency student result verification platform" },
       { file: "synapse-neet-app.webp", title: "Synapse NEET-UG Mobile Application", caption: "AI target engine and medical aspirant preparation platform" },
       { file: "duplex-maker.webp", title: "DuplexMark Back & Front Document Stamping Studio", caption: "Client-side PDF and image watermarking web application" },
@@ -347,7 +347,7 @@ const imageAlts = {
   "school-management.png": "School management ERP software administrative screenshot",
   "school-management.webp": "School management ERP software administrative screenshot",
   "savvy-mother-school.webp": "Savvy Mother International School official website screenshot",
-  "edu-nova-erp.webp": "EDU-NOVA school management ERP software dashboard screenshot",
+  "edu-nova-intl-erp.webp": "EDU-NOVA school management ERP software dashboard screenshot",
   "edu-nova-toddler-erp.webp": "Edu-Nova Pro school ERP dashboard for Savvy Mother Toddler School",
   "result-portal.webp": "Online examination result and marksheet verification portal screenshot",
   "synapse-neet-app.webp": "Synapse NEET-UG medical aspirant AI preparation mobile app screenshot",
