@@ -180,7 +180,9 @@ const pageMeta = {
       { file: "beatslot.webp", title: "BeatSlot Studio Video Template Extractor", caption: "100% offline Computer Vision and audio-beat video template extractor web application" },
       { file: "radha-swami-ecommerce.webp", title: "Radha Swami Sweets E-Commerce Store", caption: "Full-featured food and sweets e-commerce platform with live cart and order tracking" },
       { file: "institute-marksheet-generator.webp", title: "Institute Marksheet Generator", caption: "Academic transcript builder with Theory, Practical & Internal marks and PDF export" },
-      { file: "edu-nova-toddler-erp.webp", title: "Edu-Nova Pro ERP — Savvy Mother Toddler School", caption: "Full-suite school ERP for Savvy Mother Toddler School with fee collection, attendance, and CSV/PDF reports" }
+      { file: "edu-nova-toddler-erp.webp", title: "Edu-Nova Pro ERP — Savvy Mother Toddler School", caption: "Full-suite school ERP for Savvy Mother Toddler School with fee collection, attendance, and CSV/PDF reports" },
+      { file: "ampole-rope.webp", title: "AMPOLE Rope Manufacturer Website", caption: "Commercial website for AMPOLE Rope showcasing HDPE and PP rope product lines" },
+      { file: "jaypoly-trading.webp", title: "JAY TRADING HDPE Rope Manufacturer Website", caption: "Manufacturer and exporter website for JAY TRADING HDPE plastic ropes" }
     ]
   },
   "about.html": {
@@ -349,6 +351,8 @@ const imageAlts = {
   "savvy-mother-school.webp": "Savvy Mother International School official website screenshot",
   "edu-nova-intl-erp.webp": "EDU-NOVA school management ERP software dashboard screenshot",
   "edu-nova-toddler-erp.webp": "Edu-Nova Pro school ERP dashboard for Savvy Mother Toddler School",
+  "ampole-rope.webp": "AMPOLE Rope industrial rope manufacturer website screenshot",
+  "jaypoly-trading.webp": "JAY TRADING HDPE plastic ropes manufacturer and exporter website screenshot",
   "result-portal.webp": "Online examination result and marksheet verification portal screenshot",
   "synapse-neet-app.webp": "Synapse NEET-UG medical aspirant AI preparation mobile app screenshot",
   "synapse-neet-app-full.webp": "Synapse NEET-UG mobile application complete interface screenshot",
